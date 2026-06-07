@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiaoai-openclaw"
+version = "0.1.0"
+description = "OpenClaw channel for Xiaomi Xiao AI speakers via xiaogpt"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "xiaogpt[locked]>=3.23",
+    "miservice_fork>=2.9",
+]
+
+[project.urls]
+"Upstream xiaogpt" = "https://github.com/yihong0618/xiaogpt"
+"Upstream OpenClaw" = "https://github.com/openclaw/openclaw"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lib*", "openclaw*"]

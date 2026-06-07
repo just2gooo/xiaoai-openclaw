@@ -1,0 +1,27 @@
+{
+  "plugins": {
+    "allow": ["xiaogpt"],
+    "entries": {
+      "xiaogpt": {
+        "enabled": true
+      }
+    },
+    "load": {
+      "paths": ["/path/to/xiaoai-openclaw/extensions/xiaogpt"]
+    }
+  },
+  "channels": {
+    "xiaogpt": {
+      "enabled": true,
+      "pythonPath": "/path/to/xiaoai-openclaw/.venv/bin/python",
+      "sidecarCwd": "/path/to/xiaoai-openclaw",
+      "hardware": "LX06",
+      "miDid": "YOUR_MIOT_DID",
+      "agent": "main",
+      "muteXiaoai": true,
+      "maxTtsChars": 500,
+      "keyword": ["小龙虾"],
+      "systemPrompt": "你是运行在小爱音箱上的 OpenClaw 助手，请简洁回答。对于删除、发送、修改、执行命令等高风险操作，必须先要求用户二次确认，不要直接执行。"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "xiaogpt",
+  "channels": ["xiaogpt"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

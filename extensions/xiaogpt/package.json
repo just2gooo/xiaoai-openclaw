@@ -1,0 +1,26 @@
+{
+  "name": "xiaoai-openclaw-channel",
+  "version": "0.1.0",
+  "description": "XiaoGPT (Xiaomi speaker) channel plugin for OpenClaw",
+  "type": "module",
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "openclaw": {
+    "extensions": ["./dist/index.js"],
+    "channel": {
+      "id": "xiaogpt",
+      "label": "XiaoGPT",
+      "selectionLabel": "XiaoGPT (Xiaomi Speaker)",
+      "docsPath": "/channels/xiaogpt",
+      "docsLabel": "xiaogpt",
+      "blurb": "OpenClaw on Xiaomi speakers via xiaogpt Python sidecar.",
+      "order": 95
+    },
+    "install": {
+      "npmSpec": "@openclaw/xiaogpt",
+      "localPath": "extensions/xiaogpt",
+      "defaultChoice": "npm"
+    }
+  }
+}
